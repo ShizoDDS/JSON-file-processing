@@ -1,0 +1,7 @@
+[
+  {"user_id": 1, "action": "login", "time": "2026-01-28 12:00"},
+  {"user_id": 2, "action": "buy", "time": "2026-01-28 12:05"},
+  {"user_id": 1, "action": "logout", "time": "2026-01-28 12:10"},
+  {"user_id": 2, "action": "buy", "time": "2026-01-28 12:15"},
+  {"user_id": 2, "action": "buy", "time": "2026-01-28 12:15"}
+]
